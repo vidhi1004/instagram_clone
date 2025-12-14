@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input, textarea, button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    background: #3897f0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.post {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+.post img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+.post .caption {
+    margin-top: 5px;
+}
+.comment-section {
+    margin-top: 10px;
+}
+.comment {
+    margin-bottom: 5px;
+}
+.comment .username {
+    font-weight: bold;
+}
+.comment .text {
+    margin-left: 5px;
+}
+.comment-input {
+    display: flex;
+    margin-top: 10px;
+}
+.comment-input input {
+    flex: 1;
+    padding: 8px;
+}
+.comment-input button {
+    padding: 8px 12px;
+    margin-left: 5px;
+}
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+.loader {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #3498db;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 2s linear infinite;
+    margin: 20px auto;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
